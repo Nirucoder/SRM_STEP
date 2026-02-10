@@ -1,2 +1,2 @@
 # SRM_STEP
-All programs done in srm step program
+Hello App – Simple Java Hello World Application for Learning Git and GitFlow
