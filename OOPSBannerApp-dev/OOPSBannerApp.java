@@ -1,19 +1,19 @@
 public class OOPSBannerApp {
     public static void main(String[] args) {
+        // Storing banner lines in an array for better modularity (UC4)
+        String[] bannerLines = {
+            String.join(" ", "  *   ", "  *   ", " ** ", " *** "),
+            String.join(" ", " *  * ", " *  * ", " *  * ", " **    "),
+            String.join(" ", "*    *", "*    *", " *  * ", " **    "),
+            String.join(" ", "*    *", "*    *", " ** ", "  ** "),
+            String.join(" ", "*    *", "*    *", " *     ", "     *"),
+            String.join(" ", " *  * ", " *  * ", " *     ", "     *"),
+            String.join(" ", "  *   ", "  *   ", " *     ", " ** ")
+        };
 
-        // Line 1
-        System.out.println(String.join(" ", "  *   ", "  *   ", " ** ", " *** "));
-        // Line 2
-        System.out.println(String.join(" ", " *  * ", " *  * ", " *  * ", " **    "));
-        // Line 3
-        System.out.println(String.join(" ", "*    *", "*    *", " *  * ", " **    "));
-        // Line 4
-        System.out.println(String.join(" ", "*    *", "*    *", " ** ", "  ** "));
-        // Line 5
-        System.out.println(String.join(" ", "*    *", "*    *", " *     ", "     *"));
-        // Line 6
-        System.out.println(String.join(" ", " *  * ", " *  * ", " *     ", "     *"));
-        // Line 7
-        System.out.println(String.join(" ", "  *   ", "  *   ", " *     ", " ** "));
+        // Using a loop to print the banner lines
+        for (String line : bannerLines) {
+            System.out.println(line);
+        }
     }
 }
